@@ -52,6 +52,7 @@ created_at datetime default current_timestamp
 ```
 
 ### DESC users;
+```
 +------------+-------------+------+-----+---------------------+----------------+  
 | Field      | Type        | Null | Key | Default             | Extra          |  
 +------------+-------------+------+-----+---------------------+----------------+  
@@ -63,8 +64,10 @@ created_at datetime default current_timestamp
 | gender     | varchar(10) | YES  |     | NULL                |                |  
 | created_at | datetime    | YES  |     | current_timestamp() |                |  
 +------------+-------------+------+-----+---------------------+----------------+  
+```
 
 ### DESC user_table_1;
+```
 +------------+-------------+------+-----+---------------------+----------------+  
 | Field      | Type        | Null | Key | Default             | Extra          |  
 +------------+-------------+------+-----+---------------------+----------------+  
@@ -76,3 +79,4 @@ created_at datetime default current_timestamp
 | wind_speed | float       | YES  |     | NULL                |                |  
 | created_at | datetime    | YES  |     | current_timestamp() |                |  
 +------------+-------------+------+-----+---------------------+----------------+  
+```
