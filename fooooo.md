@@ -34,7 +34,7 @@ python signup.py
 ```
 
 테스트 데이터 넣는 SQL문
-insert into users (ID, password, nickname, age, gender) values ('아이디', '비밀번호', '닉네임', 20, 1);
+insert into users (ID, password, nickname, age, gender) values ('아이디', '비밀번호', '닉네임', 20, 1);  
 
 insert into user_table_1 (top, bottom) values ('상의', '하의');
 
@@ -52,27 +52,27 @@ created_at datetime default current_timestamp
 ```
 
 ### DESC users;
-+------------+-------------+------+-----+---------------------+----------------+
-| Field      | Type        | Null | Key | Default             | Extra          |
-+------------+-------------+------+-----+---------------------+----------------+
-| user_id    | int(11)     | NO   | PRI | NULL                | auto_increment |
-| ID         | varchar(20) | NO   | UNI | NULL                |                |
-| password   | varchar(50) | NO   |     | NULL                |                |
-| nickname   | varchar(20) | NO   |     | NULL                |                |
-| age        | int(11)     | YES  |     | NULL                |                |
-| gender     | varchar(10) | YES  |     | NULL                |                |
-| created_at | datetime    | YES  |     | current_timestamp() |                |
-+------------+-------------+------+-----+---------------------+----------------+
++------------+-------------+------+-----+---------------------+----------------+  
+| Field      | Type        | Null | Key | Default             | Extra          |  
++------------+-------------+------+-----+---------------------+----------------+  
+| user_id    | int(11)     | NO   | PRI | NULL                | auto_increment |  
+| ID         | varchar(20) | NO   | UNI | NULL                |                |  
+| password   | varchar(50) | NO   |     | NULL                |                |  
+| nickname   | varchar(20) | NO   |     | NULL                |                |  
+| age        | int(11)     | YES  |     | NULL                |                |  
+| gender     | varchar(10) | YES  |     | NULL                |                |  
+| created_at | datetime    | YES  |     | current_timestamp() |                |  
++------------+-------------+------+-----+---------------------+----------------+  
 
 ### DESC user_table_1;
-+------------+-------------+------+-----+---------------------+----------------+
-| Field      | Type        | Null | Key | Default             | Extra          |
-+------------+-------------+------+-----+---------------------+----------------+
-| id         | int(11)     | NO   | PRI | NULL                | auto_increment |
-| top        | varchar(20) | NO   |     | NULL                |                |
-| bottom     | varchar(20) | NO   |     | NULL                |                |
-| weather    | varchar(20) | YES  |     | NULL                |                |
-| temp       | float       | YES  |     | NULL                |                |
-| wind_speed | float       | YES  |     | NULL                |                |
-| created_at | datetime    | YES  |     | current_timestamp() |                |
-+------------+-------------+------+-----+---------------------+----------------+
++------------+-------------+------+-----+---------------------+----------------+  
+| Field      | Type        | Null | Key | Default             | Extra          |  
++------------+-------------+------+-----+---------------------+----------------+  
+| id         | int(11)     | NO   | PRI | NULL                | auto_increment |  
+| top        | varchar(20) | NO   |     | NULL                |                |  
+| bottom     | varchar(20) | NO   |     | NULL                |                |  
+| weather    | varchar(20) | YES  |     | NULL                |                |  
+| temp       | float       | YES  |     | NULL                |                |  
+| wind_speed | float       | YES  |     | NULL                |                |  
+| created_at | datetime    | YES  |     | current_timestamp() |                |  
++------------+-------------+------+-----+---------------------+----------------+  
