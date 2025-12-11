@@ -33,9 +33,8 @@ login(ID, password)
 python signup.py
 ```
 
-테스트 데이터 넣는 SQL문
+## 테스트 데이터 넣는 SQL문  
 insert into users (ID, password, nickname, age, gender) values ('아이디', '비밀번호', '닉네임', 20, 1);  
-
 insert into user_table_1 (top, bottom) values ('상의', '하의');
 
 유저 개인 테이블 생성하는 SQL문
